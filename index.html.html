@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Lanchenbi ❤️ | New Year 2027</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --pink:#ff4f91;
+  --deep:#a51655;
+  --purple:#70427e;
+  --light:#fff0f6;
+  --gold:#ffd47a;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  color:#54213c;
+  background:
+    radial-gradient(circle at 15% 10%,#ffe0ed,transparent 35%),
+    radial-gradient(circle at 90% 80%,#e9d9ff,transparent 35%),
+    linear-gradient(135deg,#fff0f6,#ffe4ef,#f3e5ff);
+  overflow-x:hidden;
+}
+
+button,textarea,input[type="text"] {
+  font-family:inherit;
+}
+
+button {
+  border:0;
+  cursor:pointer;
+  transition:.25s;
+}
+
+button:hover {
+  transform:translateY(-2px);
+}
+
+h1,h2,h3,.romantic {
+  font-family:'Dancing Script',cursive;
+}
+
+h1 {
+  font-size:clamp(3rem,8vw,5rem);
+  color:var(--deep);
+  margin:12px 0;
+}
+
+h2 {
+  font-size:clamp(2.4rem,6vw,3.7rem);
+  color:var(--deep);
+  margin:8px 0 16px;
+}
+
+p {
+  line-height:1.8;
+}
+
+.screen {
+  display:none;
+  min-height:100vh;
+  padding:35px 16px 55px;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  animation:appear .7s ease;
+}
+
+.screen.active {
+  display:flex;
+}
+
+@keyframes appear {
+  from {
+    opacity:0;
+    transform:translateY(12px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.card {
+  width:min(900px,100%);
+  padding:clamp(22px,5vw,45px);
+  background:rgba(255,255,255,.86);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:30px;
+  box-shadow:0 15px 55px rgba(143,49,98,.16);
+  backdrop-filter:blur(12px);
+  position:relative;
+  z-index:2;
+}
+
+.small-card {
+  max-width:650px;
+}
+
+.subtitle {
+  color:#94516f;
+  font-size:1rem;
+}
+
+.lock-input {
+  width:min(320px,100%);
+  padding:13px 18px;
+  border-radius:30px;
+  border:2px solid #f0b0cb;
+  outline:none;
+  font-size:1rem;
+  text-align:center;
+  color:#54213c;
+  background:#fffafd;
+  margin:12px auto 6px;
+  display:block;
+}
+
+.lock-input:focus {
+  border-color:#ff4f91;
+  box-shadow:0 0 0 4px #ffd7e8;
+}
+
+#lockError {
+  color:#c91f5c;
+  font-size:.9rem;
+  min-height:22px;
+  margin:6px 0 10px;
+}
+
+.btn {
+  padding:13px 25px;
+  border-radius:30px;
+  color:white;
+  font-size:.95rem;
+  font-weight:600;
+  background:linear-gradient(135deg,#ff5b9a,#b63b83);
+  box-shadow:0 7px 18px #eaa1c4;
+  margin:7px;
+}
+
+.btn.secondary {
+  background:linear-gradient(135deg,#9b65b4,#67417f);
+  box-shadow:0 7px 18px #c5a4d3;
+}
+
+.btn.gold {
+  background:linear-gradient(135deg,#f5c76c,#d58a39);
+  box-shadow:0 7px 18px #e7c18c;
+}
+
+.btn:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+  transform:none;
+}
+
+.heart {
+  color:#ff4f91;
+  animation:heartbeat 1.3s infinite;
+  display:inline-block;
+}
+
+@keyframes heartbeat {
+  0%,100% {transform:scale(1);}
+  50% {transform:scale(1.2);}
+}
+
+.floating-heart {
+  position:fixed;
+  bottom:-35px;
+  color:rgba(255,65,135,.45);
+  pointer-events:none;
+  z-index:1;
+  animation:floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* FIREWORKS */
+
+#fireworks {
+  position:fixed;
+  inset:0;
+  z-index:5;
+  pointer-events:none;
+  width:100%;
+  height:100%;
+}
+
+#goodbyeScreen .card {
+  background:rgba(48,13,54,.90);
+  color:white;
+  border:1px solid rgba(255,255,255,.25);
+}
+
+#goodbyeScreen h1,
+#goodbyeScreen h2 {
+  color:#ffd2e5;
+}
+
+#goodbyeScreen p {
+  color:#ffe9f3;
+}
+
+/* PHOTO GALLERY */
+
+.photo-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(155px,1fr));
+  gap:25px 15px;
+  margin:30px 0;
+}
+
+.photo-tile {
+  background:#fff7fb;
+  border:1px solid #ffd0e2;
+  border-radius:20px;
+  padding:12px 8px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.photo-tile:hover,
+.photo-tile.selected {
+  transform:translateY(-5px) scale(1.02);
+  box-shadow:0 8px 25px #eab0cc;
+  border:2px solid #ff5b9a;
+}
+
+.photo-tile p {
+  font-size:.8rem;
+  margin:8px 0 0;
+  color:#99476c;
+}
+
+.heart-photo {
+  width:100%;
+  max-width:190px;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  clip-path:url(#heartClip);
+  filter:drop-shadow(0 5px 7px rgba(190,45,105,.25));
+  display:block;
+  margin:auto;
+}
+
+.main-heart-frame {
+  width:min(330px,78vw);
+  margin:25px auto;
+  position:relative;
+  padding:12px;
+  border-radius:25px;
+  background:linear-gradient(135deg,#ffb5d1,#fff1a9,#d8a6ff,#ff8fba);
+  box-shadow:0 0 25px #ff9bc5,0 0 55px #e9a8d4;
+  animation:frameGlow 3s ease-in-out infinite alternate;
+}
+
+.heart-photo-collage {
+  width:100%;
+  aspect-ratio:1/1;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-template-rows:repeat(3,1fr);
+  gap:3px;
+  overflow:hidden;
+  clip-path:url(#heartClip);
+  background:#ff9bc5;
+}
+
+.heart-photo-collage img {
+  width:100%;
+  height:100%;
+  min-width:0;
+  min-height:0;
+  display:block;
+  object-fit:cover;
+  background:#ffe0ed;
+}
+
+.heart-photo-collage img:nth-child(1) { grid-area:1 / 2 / 2 / 3; }
+.heart-photo-collage img:nth-child(2) { grid-area:1 / 3 / 2 / 4; }
+.heart-photo-collage img:nth-child(3) { grid-area:2 / 1 / 3 / 2; }
+.heart-photo-collage img:nth-child(4) { grid-area:2 / 2 / 3 / 3; }
+.heart-photo-collage img:nth-child(5) { grid-area:2 / 3 / 3 / 4; }
+.heart-photo-collage img:nth-child(6) { grid-area:2 / 4 / 3 / 5; }
+.heart-photo-collage img:nth-child(7) { grid-area:3 / 1 / 4 / 2; }
+.heart-photo-collage img:nth-child(8) { grid-area:3 / 2 / 4 / 3; }
+.heart-photo-collage img:nth-child(9) { grid-area:3 / 3 / 4 / 4; }
+.heart-photo-collage img:nth-child(10) { grid-area:3 / 4 / 4 / 5; }
+
+.frame-caption {
+  font-family:'Dancing Script',cursive;
+  color:#b12e6c;
+  font-size:1.6rem;
+  margin-top:10px;
+}
+
+@keyframes frameGlow {
+  from {box-shadow:0 0 15px #ff9bc5;}
+  to {box-shadow:0 0 38px #ff65a5,0 0 65px #d6a2ff;}
+}
+
+/* PHOTO BOOTH */
+
+.booth {
+  background:linear-gradient(145deg,#fff0f7,#f2e5ff);
+  border:2px dashed #e88bb5;
+  border-radius:25px;
+  padding:18px;
+  margin:25px auto;
+  max-width:650px;
+}
+
+.camera-wrap {
+  display:none;
+  max-width:500px;
+  margin:15px auto;
+  border-radius:20px;
+  overflow:hidden;
+  background:#251525;
+}
+
+.camera-wrap video {
+  width:100%;
+  display:block;
+  transform:scaleX(-1);
+}
+
+#cameraCanvas {
+  display:none;
+}
+
+#photoStatus {
+  color:#a23b70;
+  font-size:.9rem;
+  min-height:25px;
+}
+
+#cameraStatus {
+  font-size:.85rem;
+  color:#87456a;
+}
+
+/* QUIZ */
+
+.question {
+  text-align:left;
+  background:#fff4f8;
+  padding:20px;
+  border-radius:18px;
+  margin:18px 0;
+  border:1px solid #ffd1e2;
+}
+
+.question h3 {
+  font-size:1.65rem;
+  color:#a52e67;
+  margin:0 0 12px;
+}
+
+.question label {
+  display:block;
+  padding:10px 12px;
+  margin:7px 0;
+  border-radius:12px;
+  background:white;
+  cursor:pointer;
+  font-size:.9rem;
+  text-align:left;
+  transition:.2s;
+}
+
+.question label:hover {
+  background:#ffe0ed;
+}
+
+.question input {
+  accent-color:#e8468c;
+  margin-right:8px;
+}
+
+/* WISH */
+
+textarea {
+  width:100%;
+  min-height:150px;
+  border:1px solid #e8a5c2;
+  border-radius:16px;
+  padding:15px;
+  resize:vertical;
+  outline:none;
+  font-size:.95rem;
+  color:#54213c;
+  background:#fffafd;
+}
+
+textarea:focus {
+  border-color:#ec4d91;
+  box-shadow:0 0 0 3px #ffd7e8;
+}
+
+/* CONSENT */
+
+.consent {
+  background:#fff1f7;
+  border:1px solid #f4c2d7;
+  border-radius:15px;
+  padding:15px;
+  text-align:left;
+  font-size:.85rem;
+  margin:20px 0;
+}
+
+.consent input {
+  accent-color:#e8468c;
+}
+
+#finalStatus {
+  font-size:.9rem;
+  color:#8d3865;
+  min-height:25px;
+  overflow-wrap:anywhere;
+}
+
+footer {
+  font-size:.8rem;
+  color:#a56b89;
+  margin-top:30px;
+}
+
+@media(max-width:500px) {
+  .photo-grid {
+    grid-template-columns:repeat(2,1fr);
+    gap:15px 9px;
+  }
+
+  .photo-tile {
+    padding:7px 5px;
+  }
+
+  .card {
+    border-radius:22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEART SHAPE CLIP -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+      <path d="M0.5,0.93 C0.42,0.85 0.02,0.57 0.02,0.29 C0.02,0.10 0.15,0 0.31,0 C0.40,0 0.47,0.06 0.5,0.15 C0.53,0.06 0.60,0 0.69,0 C0.85,0 0.98,0.10 0.98,0.29 C0.98,0.57 0.58,0.85 0.5,0.93 Z"/>
+    </clipPath>
+  </defs>
+</svg>
+
+<canvas id="fireworks"></canvas>
+
+<!-- =================================
+     0. NAME LOCK
+================================= -->
+
+<section class="screen active" id="lockScreen">
+  <div class="card small-card">
+
+    <div style="font-size:3rem">🔒 💌 💗</div>
+
+    <h1>Only For You</h1>
+
+    <p class="romantic" style="font-size:1.7rem;color:#d13d7c">
+      Enter your name to unlock this little surprise ❤️
+    </p>
+
+    <input
+      type="text"
+      id="nameInput"
+      class="lock-input"
+      placeholder="Write your name..."
+      autocomplete="off"
+    >
+
+    <div id="lockError"></div>
+
+    <button class="btn" onclick="unlockSite()">
+      Unlock Surprise ❤️
+    </button>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     1. WELCOME
+================================= -->
+
+<section class="screen" id="welcomeScreen">
+  <div class="card small-card">
+
+    <div style="font-size:3rem">💌 🌹 💗</div>
+
+    <h1>For My Lanchenbi</h1>
+
+    <p class="romantic" style="font-size:1.8rem;color:#d13d7c">
+      My beautiful wife, my sweetheart... 🥹
+    </p>
+
+    <p>
+      I made this little world just for you.
+      A place filled with love, memories, smiles and a few surprises.
+    </p>
+
+    <p>
+      Take my hand, sweetheart. Let's welcome another beautiful year together. 💕
+    </p>
+
+    <button class="btn" onclick="showScreen('goodbyeScreen');startFireworks()">
+      Open Your Surprise ❤️
+    </button>
+
+    <footer>Made with all my love, especially for you.</footer>
+  </div>
+</section>
+
+
+<!-- =================================
+     2. GOODBYE 2026
+================================= -->
+
+<section class="screen" id="goodbyeScreen">
+  <div class="card small-card">
+
+    <div style="font-size:3rem">🎆 ✨ 🎇</div>
+
+    <h2>Goodbye, 2026</h2>
+
+    <h1>Thank You, 2026</h1>
+
+    <p>
+      Another year is becoming a beautiful collection of memories.
+      Some moments made us smile, some taught us lessons,
+      and some reminded us how precious life really is.
+    </p>
+
+    <p>
+      As 2026 comes to an end, I hope we leave behind the sadness,
+      carry forward the lessons and keep the sweetest memories close.
+    </p>
+
+    <p class="romantic" style="font-size:1.8rem;color:#ffd2e5">
+      "The most beautiful memories are the ones that have you in them."
+    </p>
+
+    <p>
+      And now, my love, let's welcome another chapter. ❤️
+    </p>
+
+    <button class="btn gold" onclick="stopFireworks();showScreen('newyearScreen');startFireworks()">
+      Welcome 2027 💖
+    </button>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     3. NEW YEAR WISH
+================================= -->
+
+<section class="screen" id="newyearScreen">
+  <div class="card">
+
+    <div style="font-size:3rem">🥂 🎉 💕</div>
+
+    <h1>Happy New Year 2027!</h1>
+
+    <h2>My Dearest Lanchenbi ❤️</h2>
+
+    <p>
+      May this new year bring you endless reasons to smile,
+      peaceful days, good health, beautiful opportunities
+      and dreams that slowly become real.
+    </p>
+
+    <p>
+      I hope your mornings feel brighter, your nights feel peaceful,
+      and your heart always finds reasons to be happy.
+    </p>
+
+    <p class="romantic" style="font-size:2rem;color:#d13d7c">
+      "If I could make one wish for 2027, it would be to see you happy,
+      smiling and shining in every season of life."
+    </p>
+
+    <p>
+      I hope we make more memories, share more laughter,
+      understand each other more deeply and keep choosing each other.
+    </p>
+
+    <p>
+      You deserve a year as beautiful as your smile, sweetheart. 🌹
+    </p>
+
+    <button class="btn" onclick="stopFireworks();showScreen('photoScreen')">
+      Enter Our Little Photo World 📸
+    </button>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     4. PHOTO GALLERY AND PHOTO BOOTH
+================================= -->
+
+<section class="screen" id="photoScreen">
+  <div class="card">
+
+    <div style="font-size:2.5rem">📸 💗 🌷</div>
+
+    <h2>Our Little Memory Gallery</h2>
+
+    <p class="subtitle">
+      Every picture holds a little piece of beauty.
+    </p>
+
+    <div class="main-heart-frame">
+      <div class="heart-photo-collage" id="heartPhotoCollage" aria-label="All ten photos of Lanchenbi in one heart frame"></div>
+      <div class="frame-caption">My Beautiful Wife ❤️</div>
+    </div>
+
+    <p id="photoStatus">
+      Choose a memory below or create a brand-new one!
+    </p>
+
+    <h2 style="font-size:2.3rem">💕 The Heart Gallery 💕</h2>
+
+    <div class="photo-grid" id="photoGallery"></div>
+
+    <div class="booth">
+
+      <h2 style="font-size:2.4rem">Our Little Photo Booth</h2>
+
+      <p>
+        Come on, sweetheart! Let's capture another beautiful smile. 🥰
+      </p>
+
+      <button class="btn" onclick="openCamera()">
+        📷 Open Selfie Camera
+      </button>
+
+      <button class="btn secondary" onclick="document.getElementById('galleryInput').click()">
+        🖼️ Choose From Gallery
+      </button>
+
+      <input
+        id="galleryInput"
+        type="file"
+        accept="image/jpeg,image/png,image/webp"
+        hidden
+      >
+
+      <input
+        id="cameraInput"
+        type="file"
+        accept="image/*"
+        capture="user"
+        hidden
+      >
+
+      <div class="camera-wrap" id="cameraWrap">
+        <video id="cameraVideo" autoplay playsinline></video>
+      </div>
+
+      <div id="cameraStatus"></div>
+
+      <div>
+        <button
+          class="btn gold"
+          id="captureBtn"
+          style="display:none"
+          onclick="takePhoto()"
+        >
+          💗 Capture My Smile
+        </button>
+
+        <button
+          class="btn secondary"
+          id="closeCameraBtn"
+          style="display:none"
+          onclick="closeCamera()"
+        >
+          Close Camera
+        </button>
+      </div>
+
+      <canvas id="cameraCanvas"></canvas>
+
+      <p style="font-size:.8rem;color:#92506e">
+        Camera access may require HTTPS or localhost.
+        If the live camera does not open, use the gallery or camera picker.
+      </p>
+
+    </div>
+
+    <div class="consent">
+      <label>
+        <input type="checkbox" id="photoConsent">
+
+        I agree to upload the photo I personally select or take
+        to the connected Google Drive folder. My photo will not
+        be uploaded unless I tick this box.
+      </label>
+    </div>
+
+    <p class="romantic" style="font-size:1.5rem;color:#d13d7c">
+      "My favourite view will always be your smile." 💗
+    </p>
+
+    <button class="btn" onclick="showScreen('quizScreen')">
+      Continue to Our Little Love Quiz 💌
+    </button>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     5. ROMANTIC LOVE QUIZ
+================================= -->
+
+<section class="screen" id="quizScreen">
+  <div class="card">
+
+    <div style="font-size:3rem">💌 🧸 💗</div>
+
+    <h2>A Little Love Quiz</h2>
+
+    <p class="romantic" style="font-size:1.6rem;color:#d13d7c">
+      Just for my favourite girl, Lanchenbi 🌹
+    </p>
+
+    <p>
+      Five little questions, sweetheart.
+      There are no wrong answers.
+      Just follow your heart and let me know what's inside it. 🥰
+    </p>
+
+    <form id="quizForm">
+
+      <div class="question">
+        <h3>💕 1. If we could spend a whole day together, what would you choose?</h3>
+
+        <label>
+          <input type="radio" name="q1" value="A cosy day cuddling and watching movies">
+          A cosy day cuddling and watching movies 🧸
+        </label>
+
+        <label>
+          <input type="radio" name="q1" value="A romantic walk holding hands">
+          A romantic walk holding hands 🌷
+        </label>
+
+        <label>
+          <input type="radio" name="q1" value="A little adventure together">
+          A little adventure together 🌈
+        </label>
+
+        <label>
+          <input type="radio" name="q1" value="Just talking and laughing together">
+          Just talking and laughing together until we forget the time 💗
+        </label>
+      </div>
+
+
+      <div class="question">
+        <h3>🥹 2. What makes you feel most loved?</h3>
+
+        <label>
+          <input type="radio" name="q2" value="Sweet words and compliments">
+          Sweet words and compliments 💌
+        </label>
+
+        <label>
+          <input type="radio" name="q2" value="Little surprises">
+          Little surprises and thoughtful gifts 🎀
+        </label>
+
+        <label>
+          <input type="radio" name="q2" value="Time and attention">
+          Time, attention and being together ❤️
+        </label>
+
+        <label>
+          <input type="radio" name="q2" value="Hugs and affection">
+          Warm hugs and affection 🫂
+        </label>
+      </div>
+
+
+      <div class="question">
+        <h3>🌹 3. What would you wish for us in 2027?</h3>
+
+        <label>
+          <input type="radio" name="q3" value="More beautiful memories">
+          More beautiful memories together 📸
+        </label>
+
+        <label>
+          <input type="radio" name="q3" value="More laughter and happiness">
+          More laughter and happiness 🥰
+        </label>
+
+        <label>
+          <input type="radio" name="q3" value="Understanding and support">
+          More understanding and support 🤍
+        </label>
+
+        <label>
+          <input type="radio" name="q3" value="A love that grows stronger">
+          A love that grows sweeter and stronger every day 💞
+        </label>
+      </div>
+
+
+      <div class="question">
+        <h3>😘 4. If I could give you one surprise, what would make you smile the most?</h3>
+
+        <label>
+          <input type="radio" name="q4" value="A romantic handwritten letter">
+          A romantic handwritten love letter 💌
+        </label>
+
+        <label>
+          <input type="radio" name="q4" value="A surprise date">
+          A surprise date just for us 🌹
+        </label>
+
+        <label>
+          <input type="radio" name="q4" value="A collection of our photos">
+          A collection of our sweetest photos 📷
+        </label>
+
+        <label>
+          <input type="radio" name="q4" value="A day full of affection">
+          A whole day full of hugs, kisses and affection 🧸
+        </label>
+      </div>
+
+
+      <div class="question">
+        <h3>💍 5. Complete this little love story: "My favourite kind of forever is..."</h3>
+
+        <label>
+          <input type="radio" name="q5" value="Growing old together">
+          Growing old together 👵🏻👴🏻
+        </label>
+
+        <label>
+          <input type="radio" name="q5" value="Choosing each other every day">
+          Choosing each other every single day ❤️
+        </label>
+
+        <label>
+          <input type="radio" name="q5" value="Laughing through every season">
+          Laughing together through every season 🌸
+        </label>
+
+        <label>
+          <input type="radio" name="q5" value="Making countless memories">
+          Making countless beautiful memories together ✨
+        </label>
+      </div>
+
+      <p class="romantic" style="font-size:1.5rem;color:#d13d7c">
+        "Whatever your answers are, I hope you always know how precious you are to me." 💗
+      </p>
+
+      <button class="btn" type="button" onclick="submitQuiz()">
+        Send My Little Heart Answers 💕
+      </button>
+
+    </form>
+  </div>
+</section>
+
+
+<!-- =================================
+     6. HER NEW YEAR WISH
+================================= -->
+
+<section class="screen" id="wishScreen">
+  <div class="card small-card">
+
+    <div style="font-size:3rem">🧸 💗 🌷</div>
+
+    <h2>A Little Wish From My Beautiful Wife</h2>
+
+    <p class="romantic" style="font-size:1.6rem;color:#d13d7c">
+      My sweetheart, this little space belongs to your heart. 💕
+    </p>
+
+    <p>
+      Close your eyes for a moment and imagine your happiest 2027.
+      What would make you smile? What dream would you love to achieve?
+      What beautiful moments do you wish to experience?
+    </p>
+
+    <div style="background:#fff0f7;border-radius:18px;padding:18px;margin:20px 0;text-align:left">
+
+      <p>🌸 My biggest dream for 2027 is...</p>
+
+      <p>💗 One thing I want us to experience together is...</p>
+
+      <p>🥹 Something that makes my heart happy is...</p>
+
+      <p>💍 One promise I want us to keep is...</p>
+
+    </div>
+
+    <textarea
+      id="wishText"
+      placeholder="My sweetest wish for 2027 is...
+
+I wish for happiness, beautiful memories, endless smiles, and many more moments with the person I love...
+
+My dream for us is...
+
+❤️"
+    ></textarea>
+
+    <p class="romantic" style="font-size:1.4rem;color:#c13d78">
+      "Dream big, my love. I hope this year brings you everything your beautiful heart deserves." 🌹
+    </p>
+
+    <button class="btn" onclick="showScreen('finalScreen')">
+      Keep My Little Wish 💌
+    </button>
+
+  </div>
+</section>
+
+
+<!-- =================================
+     7. FINAL ROMANTIC LETTER
+================================= -->
+
+<section class="screen" id="finalScreen">
+  <div class="card small-card">
+
+    <div style="font-size:3rem">💐 💍 💗</div>
+
+    <h1>To My Dearest Lanchenbi</h1>
+
+    <p class="romantic" style="font-size:1.8rem;color:#c13d78">
+      My beautiful wife, my sweetheart... ❤️
+    </p>
+
+    <p>
+      As we welcome 2027, I want you to remember something:
+      you are not just someone who shares my days.
+      You are someone who makes ordinary moments feel special.
+    </p>
+
+    <p>
+      I may not always find the perfect words to express my love,
+      and I may not always be able to give you everything you dream of,
+      but I hope I can keep giving you reasons to smile,
+      reasons to feel loved, and reasons to believe that you are never alone.
+    </p>
+
+    <p>
+      I don't wish for a perfect year, because no year can be perfect.
+      I wish for a year where we understand each other more,
+      laugh a little louder, forgive a little quicker,
+      hold each other a little closer and make memories worth keeping.
+    </p>
+
+    <p class="romantic" style="font-size:1.8rem;color:#c13d78">
+      I want to celebrate your happiness, support your dreams,
+      comfort you on difficult days and keep falling in love
+      with the little things that make you YOU. 🥹
+    </p>
+
+    <p>
+      When you feel tired, I hope you find comfort.
+      When you doubt yourself, I hope you remember your strength.
+      When you smile, I hope you know that your happiness is precious.
+    </p>
+
+    <p>
+      Thank you for being my wife, my love and my favourite person
+      to make beautiful memories with.
+    </p>
+
+    <h2>My 2027 Promise 💍</h2>
+
+    <p class="romantic" style="font-size:1.65rem;color:#c13d78">
+      "I will keep choosing you, keep appreciating you,
+      keep learning how to love you better, and keep finding
+      little ways to make you smile."
+    </p>
+
+    <h1 style="font-size:3.5rem">
+      Happy New Year, My Love! 🎆
+    </h1>
+
+    <p class="romantic" style="font-size:2rem;color:#c13d78">
+      Forever yours, with all my heart. ❤️
+    </p>
+
+    <div class="consent">
+
+      <strong>One last little thing, sweetheart... 💌</strong>
+
+      <p>
+        Would you like to send your quiz answers and your beautiful
+        New Year wish to our Google Sheet?
+      </p>
+
+      <label>
+        <input type="checkbox" id="dataConsent">
+        Yes, I agree to send my quiz answers and written wish.
+      </label>
+
+    </div>
+
+    <button class="btn" id="sendBtn" onclick="sendAllData()">
+      Send My Heart to You 💗
+    </button>
+
+    <p id="finalStatus"></p>
+
+    <button class="btn secondary" onclick="showScreen('photoScreen')">
+      Visit Our Memories Again 📸
+    </button>
+
+    <footer>
+      Made with love for Lanchenbi. Always and forever. 💕
+    </footer>
+
+  </div>
+</section>
+
+
+<script>
+
+/* ==========================================
+   0. NAME LOCK
+========================================== */
+
+const GIRL_NAME = "Lanchenbi";
+
+function unlockSite() {
+  const entered = document.getElementById("nameInput").value.trim().toLowerCase();
+  const errorEl = document.getElementById("lockError");
+
+  if (entered === GIRL_NAME.toLowerCase()) {
+    errorEl.textContent = "";
+    showScreen("welcomeScreen");
+  } else {
+    errorEl.textContent = "This surprise is locked only for Lanchenbi. 💗";
+  }
+}
+
+document.getElementById("nameInput").addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    unlockSite();
+  }
+});
+
+
+/* ==========================================
+   1. GOOGLE CONNECTION
+========================================== */
+
+const SCRIPT_URL =
+"https://script.google.com/macros/s/AKfycbwnTI91-iQjQShGzDbEKCNbgeR3iDMIPsRii4i9u5Sm3W8yBNS2XmLPLOOWHSa13tmJ/exec";
+
+
+/* ==========================================
+   2. YOUR TEN ORIGINAL PHOTOS
+========================================== */
+
+const photos = [
+  "https://drive.google.com/file/d/1iyvGisvFuUZ5a5Gjk4CiXOQozOFaQLpt/view?usp=sharing",
+  "https://drive.google.com/file/d/1uzPY9AcGaGPaJmGpUHt_YIqpdNx8d_HK/view?usp=drive_link",
+  "https://drive.google.com/file/d/1JFpnFZ5kakNV8c6arfqGAFpRCblfZ1Vr/view?usp=sharing",
+  "https://drive.google.com/file/d/1rp2IKzH5_q8UY24AF6Yq0HUd8asLf5Br/view?usp=sharing",
+  "https://drive.google.com/file/d/1fa7Qi_CmhIhfVrhIJMazCsa6RTLs4HCG/view?usp=drive_link",
+  "https://drive.google.com/file/d/1pSFUdlU9LOYro0hWWiQUwd-eQyKSGCmj/view?usp=sharing",
+  "https://drive.google.com/file/d/1hY9KshHa8VnkaVZxOdgWVyE2qlICbzbL/view?usp=sharing",
+  "https://drive.google.com/file/d/1Pkg9v3lGYaCNUm8f3Um0TC1X2md73bva/view?usp=sharing",
+  "https://drive.google.com/file/d/1RzAFdZDLmXhDfUkDGlbyc4oQHr877qdy/view?usp=sharing",
+  "https://drive.google.com/file/d/1G9W4IrmycuueCWEU2M-H142utP3g7NT6/view?usp=sharing"
+];
+
+
+let quizAnswers = {};
+let selectedPhotoFile = null;
+let cameraStream = null;
+let objectUrl = null;
+
+
+/* ==========================================
+   3. SCREEN NAVIGATION
+========================================== */
+
+function showScreen(id) {
+
+  document.querySelectorAll(".screen").forEach(screen => {
+    screen.classList.remove("active");
+  });
+
+  document.getElementById(id).classList.add("active");
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+}
+
+
+/* ==========================================
+   4. FLOATING HEARTS
+========================================== */
+
+function createFloatingHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "floating-heart";
+
+  heart.textContent = ["❤","💕","💗","💖","♡"][
+    Math.floor(Math.random()*5)
+  ];
+
+  heart.style.left = Math.random()*100+"vw";
+
+  heart.style.fontSize = (12+Math.random()*22)+"px";
+
+  heart.style.animationDuration = (5+Math.random()*6)+"s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),12000);
+}
+
+setInterval(createFloatingHeart,650);
+
+
+/* ==========================================
+   5. FIREWORKS
+========================================== */
+
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+
+let fireworks = [];
+let fireworkAnimation = null;
+let fireworksRunning = false;
+
+function resizeCanvas() {
+
+  canvas.width = window.innerWidth*devicePixelRatio;
+  canvas.height = window.innerHeight*devicePixelRatio;
+
+  ctx.setTransform(
+    devicePixelRatio,0,0,
+    devicePixelRatio,0,0
+  );
+}
+
+window.addEventListener("resize",resizeCanvas);
+
+resizeCanvas();
+
+function createFirework() {
+
+  const x = Math.random()*window.innerWidth;
+  const y = Math.random()*window.innerHeight*.55+30;
+
+  const colors = [
+    "#ff6ca8",
+    "#ffd166",
+    "#ffffff",
+    "#c99bff",
+    "#ff9b52"
+  ];
+
+  for(let i=0;i<65;i++) {
+
+    const angle = Math.PI*2*i/65;
+    const speed = Math.random()*4+1;
+
+    fireworks.push({
+      x:x,
+      y:y,
+      vx:Math.cos(angle)*speed,
+      vy:Math.sin(angle)*speed,
+      life:75,
+      color:colors[Math.floor(Math.random()*colors.length)]
+    });
+  }
+}
+
+function animateFireworks() {
+
+  if(!fireworksRunning) return;
+
+  ctx.clearRect(
+    0,0,
+    window.innerWidth,
+    window.innerHeight
+  );
+
+  if(Math.random()<.055) {
+    createFirework();
+  }
+
+  fireworks.forEach((particle,index) => {
+
+    particle.x += particle.vx;
+    particle.y += particle.vy;
+    particle.vy += .025;
+    particle.life--;
+
+    ctx.globalAlpha = Math.max(0,particle.life/75);
+
+    ctx.fillStyle = particle.color;
+
+    ctx.beginPath();
+
+    ctx.arc(
+      particle.x,
+      particle.y,
+      2.3,
+      0,
+      Math.PI*2
+    );
+
+    ctx.fill();
+
+    if(particle.life<=0) {
+      fireworks.splice(index,1);
+    }
+  });
+
+  ctx.globalAlpha = 1;
+
+  fireworkAnimation = requestAnimationFrame(animateFireworks);
+}
+
+function startFireworks() {
+
+  if(fireworksRunning) return;
+
+  fireworksRunning = true;
+  fireworks = [];
+
+  animateFireworks();
+}
+
+function stopFireworks() {
+
+  fireworksRunning = false;
+
+  cancelAnimationFrame(fireworkAnimation);
+
+  ctx.clearRect(
+    0,0,
+    window.innerWidth,
+    window.innerHeight
+  );
+}
+
+
+/* ==========================================
+   6. PHOTO GALLERY
+========================================== */
+
+const gallery = document.getElementById("photoGallery");
+const heartPhotoCollage = document.getElementById("heartPhotoCollage");
+
+function extractDriveId(url) {
+  const cleanUrl = String(url).trim();
+  const match =
+    cleanUrl.match(/\/file\/d\/([^/]+)/) ||
+    cleanUrl.match(/[?&]id=([^&]+)/);
+  return match ? match[1] : null;
+}
+
+function setPhotoSource(img, photoUrl) {
+  const id = extractDriveId(photoUrl);
+  const thumb = id
+    ? `https://drive.google.com/thumbnail?id=${id}&sz=w1000`
+    : String(photoUrl).trim();
+  const fallbacks = id
+    ? [
+        thumb,
+        `https://drive.google.com/uc?export=view&id=${id}`,
+        `https://lh3.googleusercontent.com/d/${id}=w1000`
+      ]
+    : [thumb];
+
+  let attempt = 0;
+
+  img.onerror = () => {
+    attempt += 1;
+    if (attempt < fallbacks.length) {
+      img.src = fallbacks[attempt];
+      return;
+    }
+    img.onerror = null;
+    img.dataset.missing = "true";
+    img.alt = "Photo unavailable";
+    img.style.objectFit = "contain";
+    img.src =
+      "data:image/svg+xml;utf8," +
+      encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#ffe4ef"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#a51655" font-family="sans-serif" font-size="18">Drive photo locked</text></svg>'
+      );
+  };
+
+  img.src = fallbacks[0];
+}
+
+function showMainPhoto(src) {
+  const firstPhoto = heartPhotoCollage.querySelector("img");
+
+  if(firstPhoto) {
+    setPhotoSource(firstPhoto,src);
+  }
+}
+
+function buildGallery() {
+
+  gallery.innerHTML = "";
+  heartPhotoCollage.innerHTML = "";
+
+  photos.forEach((src,index) => {
+
+    const heartImg = document.createElement("img");
+    heartImg.alt = "Lanchenbi memory "+(index+1);
+    heartImg.loading = "eager";
+    setPhotoSource(heartImg,src);
+    heartPhotoCollage.appendChild(heartImg);
+
+    const tile = document.createElement("div");
+    tile.className = "photo-tile";
+
+    const img = document.createElement("img");
+    img.className = "heart-photo";
+    img.alt = "Lanchenbi memory "+(index+1);
+    img.loading = "lazy";
+    setPhotoSource(img,src);
+
+    const caption = document.createElement("p");
+    caption.textContent = "Memory "+(index+1)+" 💗";
+
+    tile.appendChild(img);
+    tile.appendChild(caption);
+
+    tile.addEventListener("click",() => {
+
+      showMainPhoto(src);
+
+      document.querySelectorAll(".photo-tile").forEach(t => {
+        t.classList.remove("selected");
+      });
+
+      tile.classList.add("selected");
+
+      document.getElementById("photoStatus").textContent =
+        "A beautiful memory selected. ❤️";
+    });
+
+    gallery.appendChild(tile);
+  });
+
+  if(photos.length) {
+    gallery.querySelector(".photo-tile")?.classList.add("selected");
+  }
+}
+
+buildGallery();
+
+
+/* ==========================================
+   7. PHOTO PICKER
+========================================== */
+
+document.getElementById("galleryInput")
+.addEventListener("change",handleFile);
+
+document.getElementById("cameraInput")
+.addEventListener("change",handleFile);
+
+function handleFile(event) {
+
+  const file = event.target.files &&
+               event.target.files[0];
+
+  if(!file) return;
+
+  const allowedTypes = [
+    "image/jpeg",
+    "image/png",
+    "image/webp"
+  ];
+
+  if(!allowedTypes.includes(file.type)) {
+
+    alert("Please choose a JPG, PNG or WEBP photo.");
+
+    event.target.value = "";
+
+    return;
+  }
+
+  if(file.size>5*1024*1024) {
+
+    alert("Please choose a photo smaller than 5 MB.");
+
+    event.target.value = "";
+
+    return;
+  }
+
+  setSelectedFile(file);
+
+  event.target.value = "";
+}
+
+function setSelectedFile(file) {
+
+  selectedPhotoFile = file;
+
+  if(objectUrl) {
+    URL.revokeObjectURL(objectUrl);
+  }
+
+  objectUrl = URL.createObjectURL(file);
+
+  showMainPhoto(objectUrl);
+
+  document.getElementById("photoStatus").textContent =
+    "Your new photo is ready in the heart frame! 💗";
+
+  document.querySelectorAll(".photo-tile").forEach(tile => {
+    tile.classList.remove("selected");
+  });
+
+  addNewPhotoToGallery(objectUrl);
+}
+
+function addNewPhotoToGallery(src) {
+
+  const tile = document.createElement("div");
+
+  tile.className = "photo-tile selected";
+
+  const img = document.createElement("img");
+
+  img.className = "heart-photo";
+  img.src = src;
+  img.alt = "New photo";
+
+  const caption = document.createElement("p");
+
+  caption.textContent = "New memory ✨";
+
+  tile.appendChild(img);
+  tile.appendChild(caption);
+
+  tile.addEventListener("click",() => {
+    showMainPhoto(src);
+  });
+
+  gallery.prepend(tile);
+}
+
+
+/* ==========================================
+   8. LIVE SELFIE CAMERA
+========================================== */
+
+async function openCamera() {
+
+  const status = document.getElementById("cameraStatus");
+
+  if(
+    !navigator.mediaDevices ||
+    !navigator.mediaDevices.getUserMedia
+  ) {
+
+    status.textContent =
+      "Live camera is unavailable here. Try the camera picker instead.";
+
+    document.getElementById("cameraInput").click();
+
+    return;
+  }
+
+  try {
+
+    cameraStream = await navigator.mediaDevices.getUserMedia({
+      video:{facingMode:"user"},
+      audio:false
+    });
+
+    const video = document.getElementById("cameraVideo");
+
+    video.srcObject = cameraStream;
+
+    document.getElementById("cameraWrap").style.display = "block";
+
+    document.getElementById("captureBtn").style.display = "inline-block";
+
+    document.getElementById("closeCameraBtn").style.display = "inline-block";
+
+    status.textContent =
+      "Smile! Your little photo booth is ready. 📸";
+
+  } catch(error) {
+
+    console.error(error);
+
+    status.textContent =
+      "Camera permission was not available. You can still choose a photo.";
+
+    document.getElementById("cameraInput").click();
+  }
+}
+
+function takePhoto() {
+
+  const video = document.getElementById("cameraVideo");
+
+  const cameraCanvas = document.getElementById("cameraCanvas");
+
+  if(!video.videoWidth) {
+
+    alert("Please wait for the camera to start.");
+
+    return;
+  }
+
+  cameraCanvas.width = video.videoWidth;
+  cameraCanvas.height = video.videoHeight;
+
+  const cameraContext = cameraCanvas.getContext("2d");
+
+  cameraContext.translate(cameraCanvas.width,0);
+
+  cameraContext.scale(-1,1);
+
+  cameraContext.drawImage(
+    video,
+    0,
+    0
+  );
+
+  cameraCanvas.toBlob(blob => {
+
+    if(!blob) {
+
+      alert("Could not capture the photo. Please try again.");
+
+      return;
+    }
+
+    const file = new File(
+      [blob],
+      "lanchenbi-selfie.jpg",
+      {type:"image/jpeg"}
+    );
+
+    setSelectedFile(file);
+
+    document.getElementById("cameraStatus").textContent =
+      "Captured! Looking lovely. 💖";
+
+    closeCamera();
+
+  },"image/jpeg",.9);
+}
+
+function closeCamera() {
+
+  if(cameraStream) {
+
+    cameraStream.getTracks().forEach(track => {
+      track.stop();
+    });
+
+    cameraStream = null;
+  }
+
+  document.getElementById("cameraVideo").srcObject = null;
+
+  document.getElementById("cameraWrap").style.display = "none";
+
+  document.getElementById("captureBtn").style.display = "none";
+
+  document.getElementById("closeCameraBtn").style.display = "none";
+}
+
+
+/* ==========================================
+   9. QUIZ
+========================================== */
+
+function submitQuiz() {
+
+  const form = document.getElementById("quizForm");
+
+  const formData = new FormData(form);
+
+  quizAnswers = {};
+
+  for(let i=1;i<=5;i++) {
+
+    const answer = formData.get("q"+i);
+
+    if(!answer) {
+
+      alert("Please answer all five questions, sweetheart. 💗");
+
+      return;
+    }
+
+    quizAnswers["Question "+i] = answer;
+  }
+
+  showScreen("wishScreen");
+}
+
+
+/* ==========================================
+   10. SEND TO GOOGLE APPS SCRIPT
+========================================== */
+
+async function sendToGoogle(payload) {
+
+  await fetch(SCRIPT_URL,{
+    method:"POST",
+    mode:"no-cors",
+    headers:{
+      "Content-Type":"text/plain;charset=UTF-8"
+    },
+    body:JSON.stringify(payload)
+  });
+}
+
+
+/* ==========================================
+   11. CONVERT PHOTO TO BASE64
+========================================== */
+
+function fileToBase64(file) {
+
+  return new Promise((resolve,reject) => {
+
+    const reader = new FileReader();
+
+    reader.onload = () => {
+
+      const result = String(reader.result);
+
+      resolve(result.split(",")[1]);
+    };
+
+    reader.onerror = reject;
+
+    reader.readAsDataURL(file);
+  });
+}
+
+
+/* ==========================================
+   12. SEND QUIZ, WISH AND PHOTO
+========================================== */
+
+async function sendAllData() {
+
+  const consent =
+    document.getElementById("dataConsent").checked;
+
+  const photoConsent =
+    document.getElementById("photoConsent").checked;
+
+  const wish =
+    document.getElementById("wishText").value.trim();
+
+  const status =
+    document.getElementById("finalStatus");
+
+  const sendBtn =
+    document.getElementById("sendBtn");
+
+
+  if(!consent) {
+
+    alert("Please tick the consent box before sending your answers and wish.");
+
+    return;
+  }
+
+  if(Object.keys(quizAnswers).length!==5) {
+
+    alert("Please complete the quiz first.");
+
+    showScreen("quizScreen");
+
+    return;
+  }
+
+  if(!wish) {
+
+    alert("Please write a little New Year wish before sending.");
+
+    showScreen("wishScreen");
+
+    return;
+  }
+
+  if(photoConsent && !selectedPhotoFile) {
+
+    alert(
+      "You gave photo consent, but have not selected or taken a new photo. Select a photo or untick photo consent."
+    );
+
+    return;
+  }
+
+  if(sendBtn.disabled) return;
+
+  sendBtn.disabled = true;
+
+  status.textContent =
+    "Sending your answers and wish... 💌";
+
+
+  try {
+
+    for(let i=1;i<=5;i++) {
+
+      status.textContent =
+        "Sending quiz answer "+i+" of 5... 💗";
+
+      await sendToGoogle({
+
+        name:GIRL_NAME,
+
+        consent:true,
+
+        type:"answer",
+
+        question:"Question "+i,
+
+        answer:quizAnswers["Question "+i]
+
+      });
+    }
+
+    status.textContent =
+      "Sending your beautiful New Year wish... 🌹";
+
+    await sendToGoogle({
+
+      name:GIRL_NAME,
+
+      consent:true,
+
+      type:"wish",
+
+      question:"New Year 2027 Wish",
+
+      answer:wish
+
+    });
+
+    if(photoConsent && selectedPhotoFile) {
+
+      status.textContent =
+        "Uploading your photo to Google Drive... 📸";
+
+      const base64 =
+        await fileToBase64(selectedPhotoFile);
+
+      await sendToGoogle({
+
+        action:"uploadPhoto",
+
+        name:GIRL_NAME,
+
+        consent:true,
+
+        image:base64,
+
+        mimeType:selectedPhotoFile.type
+
+      });
+    }
+
+    status.textContent =
+      "Your submission requests have been sent! ❤️ Please check your Google Sheet and Drive folder to confirm they arrived.";
+
+    sendBtn.textContent =
+      "Sent for Saving ❤️";
+
+
+  } catch(error) {
+
+    console.error("Submission error:",error);
+
+    status.textContent =
+      "Something went wrong. Please check your internet connection and try again.";
+
+    sendBtn.disabled = false;
+  }
+}
+
+
+/* ==========================================
+   13. CLEAN UP CAMERA
+========================================== */
+
+window.addEventListener("beforeunload",closeCamera);
+
+</script>
+
+</body>
+</html>
